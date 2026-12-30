@@ -22,4 +22,5 @@ Thư mục `docs/` là **nguồn chân lý duy nhất (Single Source of Truth)**
 | [PROGRESS.md](./PROGRESS.md) | Bảng tiến độ sống 18 ngày & nhật ký bàn giao giữa các buổi | **Đầu và cuối MỌI buổi code** |
 | [adr/ADR-001-tech-stack-and-modular-monolith.md](./adr/ADR-001-tech-stack-and-modular-monolith.md) | Quyết định #001: Angular, NestJS Modular Monolith, PostgreSQL, TypeORM | Khi cân nhắc kiến trúc ứng dụng |
 | [adr/ADR-002-infrastructure-nginx-redis-rabbitmq.md](./adr/ADR-002-infrastructure-nginx-redis-rabbitmq.md) | Quyết định #002: Nginx, Redis, RabbitMQ & dùng nguồn Audio từ GitHub | Khi cấu hình hạ tầng Docker & Media |
+| [adr/ADR-003-hybrid-dev-env-and-port-convention.md](./adr/ADR-003-hybrid-dev-env-and-port-convention.md) | Quyết định #003: Môi trường Hybrid 1-lệnh `pnpm dev` & Port Kiểu A | Khi khởi chạy hoặc sửa cấu hình dev local |
 | [roadmap/README.md](./roadmap/README.md) | Lộ trình 18 buổi (6 giai đoạn) — vừa học vừa làm chuẩn Production | Chọn bài tập cho buổi rảnh 3–4 tiếng |

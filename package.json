@@ -1,0 +1,21 @@
+{
+  "name": "speak-up-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Speak Up App — Deep Learning English app (Angular + NestJS + PostgreSQL + Redis + RabbitMQ)",
+  "scripts": {
+    "dev": "node infra/scripts/dev-up.mjs",
+    "dev:down": "docker compose --env-file .env -f infra/docker-compose.yml down",
+    "infra:up": "docker compose --env-file .env -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose --env-file .env -f infra/docker-compose.yml down",
+    "infra:ps": "docker compose --env-file .env -f infra/docker-compose.yml ps",
+    "infra:logs": "docker compose --env-file .env -f infra/docker-compose.yml logs -f",
+    "shared:build": "pnpm --filter @speak-up/shared build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  }
+}

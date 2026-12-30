@@ -1,6 +1,6 @@
 # ADR-001: Lựa Chọn Tech Stack & Kiến Trúc Modular Monolith
 
-- **Trạng thái:** Đã chốt (Accepted)
+- **Trạng thái:** Đã chốt (Accepted) — *Phần lưu trữ Audio đã được cập nhật bởi [`ADR-002`](./ADR-002-infrastructure-nginx-redis-rabbitmq.md)*
 - **Ngày quyết định:** 2026-12-30
 - **Người quyết định:** Chủ dự án (`speak-up-app`)
 

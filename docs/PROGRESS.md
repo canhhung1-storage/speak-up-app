@@ -7,11 +7,11 @@
 ## Đang Dừng Ở Đâu & Việc Cần Làm Tiếp Theo
 
 - **Cập nhật gần nhất:** 2026-12-30
-- **Mốc vừa hoàn thành:** `Day 00` — Hoàn tất hệ thống tài liệu Docs-First, bộ Kiến trúc **Master → Detail (`docs/architecture/00..07`)**, `ADR-001`, `ADR-002` và lộ trình **18 buổi** (gồm cả Nginx Gateway, Redis Cache, RabbitMQ Queue và nguồn Audio từ GitHub).
-- **Buổi tiếp theo cần làm:** [`Day 01 — Khởi tạo Monorepo & Mạng Docker speakup-net`](./roadmap/day-01.md)
+- **Mốc vừa hoàn thành:** `Day 01` — Khởi tạo Monorepo (`pnpm`), gói `@speak-up/shared`, mạng Docker `speakup-net` (Nginx `:8080`, PostgreSQL `:15432`, Redis `:16379`, RabbitMQ `:15672` / UI `:25672`) và lệnh 1-click `pnpm dev` / `pnpm dev:down`.
+- **Buổi tiếp theo cần làm:** [`Day 02 — Khởi tạo NestJS API, TypeORM Migrations & Swagger`](./roadmap/day-02.md)
 - **Việc cần chuẩn bị trước buổi tới:**
-  - Đảm bảo máy đã cài Node.js LTS (v20/22+), `pnpm`, và Docker Desktop.
-  - Chuẩn bị sẵn đường dẫn repo GitHub chứa các file nghe bài học để lập file `catalog-manifest.json` ở `Day 05`.
+  - Chỉ cần chạy `pnpm dev` là toàn bộ Docker `speakup-net` bật sẵn.
+  - Đọc nhanh [`./architecture/02-backend-nestjs.md`](./architecture/02-backend-nestjs.md) trước khi scaffold `apps/api`.
 - **Vướng mắc / Ghi chú mở:**
   - Chưa chốt thư viện UI cho Angular (Tailwind thuần vs Tailwind + PrimeNG) — sẽ chốt trước `Day 07`.
 
@@ -19,12 +19,12 @@
 
 ## Tổng Quan Tiến Độ 18 Buổi (Vừa Học Vừa Làm — Chuẩn Production)
 
-**Tiến độ:** `0 / 18 buổi hoàn thành` (Đã xong `Day 00 — Docs & Master/Detail Architecture`)
+**Tiến độ:** `1 / 18 buổi hoàn thành` (Đã xong `Day 00` & `Day 01`)
 
 | Giai đoạn | Ngày | Trọng tâm (3–4h/buổi) | Trạng thái | Ngày xong |
 | :--- | :---: | :--- | :---: | :---: |
 | **GĐ 0: Blueprint** | `Day 00` | Docs-First, Kiến trúc Master → Detail (`00`–`07`), `ADR-001`, `ADR-002` | ✅ Xong | 2026-12-30 |
-| **GĐ 1: Nền tảng** | [`Day 01`](./roadmap/day-01.md) | Monorepo (`pnpm`), Docker `speakup-net` (Nginx, Postgres, Redis, RabbitMQ) | ⬜ Chưa làm | — |
+| **GĐ 1: Nền tảng** | [`Day 01`](./roadmap/day-01.md) | Monorepo (`pnpm`), Docker `speakup-net` (Nginx, Postgres, Redis, RabbitMQ) | ✅ Xong | 2026-12-30 |
 | | [`Day 02`](./roadmap/day-02.md) | NestJS bootstrap, TypeORM + Migrations, Config, Swagger, Healthcheck | ⬜ Chưa làm | — |
 | | [`Day 03`](./roadmap/day-03.md) | Core TypeORM Entities & Migration đầu tiên (7 bảng cốt lõi) | ⬜ Chưa làm | — |
 | **GĐ 2: Auth & Nội dung** | [`Day 04`](./roadmap/day-04.md) | Google OAuth 2.0 + JWT (Access/Refresh) qua Nginx Same-Origin | ⬜ Chưa làm | — |
@@ -48,6 +48,11 @@
 ---
 
 ## Nhật Ký Phiên Làm Việc (Session Log)
+
+### 2026-12-30 — Day 01: Monorepo, `@speak-up/shared` & 1-Command `pnpm dev` (`speakup-net`)
+- **Đã làm:** Khởi tạo `pnpm-workspace.yaml`, root `package.json`, `.prettierrc`, `.editorconfig`, `.env.example`, `infra/docker-compose.yml`, `infra/nginx/default.conf`, script 1-lệnh `infra/scripts/dev-up.mjs` (Hybrid Phương án 1) và gói `@speak-up/shared` với 4 enum cốt lõi.
+- **Kiểm chứng:** `pnpm dev` tự tạo `.env`, bật 4 container `healthy` (Nginx `:8080/healthz`, PostgreSQL `:15432`, Redis `:16379`, RabbitMQ UI `:25672`) và build sạch `@speak-up/shared`.
+- **Bước tiếp theo:** Bắt đầu [`Day 02`](./roadmap/day-02.md) — khởi tạo NestJS API trong `apps/api`.
 
 ### 2026-12-30 — Day 00: Tài liệu Docs-First & Kiến trúc Master → Detail
 - **Đã làm:** Chốt phương pháp Deep Learning, chốt kiến trúc Modular Monolith & mạng Docker `speakup-net` (Nginx Gateway + Angular + NestJS + PostgreSQL + Redis + RabbitMQ), bỏ MinIO vì đã host sẵn file nghe trên GitHub, viết đầy đủ bộ `docs/architecture/00..07`, `ADR-001`, `ADR-002` và lộ trình 18 buổi.

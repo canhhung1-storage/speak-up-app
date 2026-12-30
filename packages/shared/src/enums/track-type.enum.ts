@@ -1,0 +1,7 @@
+export enum TrackType {
+  MAIN = 'MAIN',
+  VOCABULARY = 'VOCABULARY',
+  MINI_STORY = 'MINI_STORY',
+  POV = 'POV',
+  COMMENTARY = 'COMMENTARY',
+}

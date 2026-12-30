@@ -35,6 +35,7 @@ Dự án áp dụng chuẩn **Vibe Coding (Docs-First)** — chia lộ trình **
 | [docs/03-vibe-coding-workflow.md](./docs/03-vibe-coding-workflow.md) | Cẩm nang Vibe Coding cho lịch 3–4h/buổi & mẫu Prompt |
 | [docs/adr/ADR-001-tech-stack-and-modular-monolith.md](./docs/adr/ADR-001-tech-stack-and-modular-monolith.md) | ADR-001: Tech Stack & Modular Monolith |
 | [docs/adr/ADR-002-infrastructure-nginx-redis-rabbitmq.md](./docs/adr/ADR-002-infrastructure-nginx-redis-rabbitmq.md) | ADR-002: Nginx, Redis, RabbitMQ & Nguồn Audio GitHub |
+| [docs/adr/ADR-003-hybrid-dev-env-and-port-convention.md](./docs/adr/ADR-003-hybrid-dev-env-and-port-convention.md) | ADR-003: Môi trường Hybrid 1-lệnh `pnpm dev` & Port Kiểu A |
 | [docs/roadmap/README.md](./docs/roadmap/README.md) | Lộ trình tổng quan 18 buổi (6 giai đoạn) |
 | [AGENTS.md](./AGENTS.md) | Quy chuẩn & ngữ cảnh bắt buộc cho AI Coding Agent |
 
