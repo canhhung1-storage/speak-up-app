@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+.angular/
+tmp/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Raw Lesson Media & Staging (KHÔNG BAO GIỜ commit audio/PDF bản quyền lên Git)
+data/import-staging/*
+!data/import-staging/.gitkeep
+data/backups/*
+!data/backups/.gitkeep
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Coverage & Test artifacts
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
